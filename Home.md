@@ -7,3 +7,4 @@ Current To Do:
 Backlog:
 - **Improve Array ID**... The current algorithm, pattern matching, takes 1-2 minutes to process the whole image. Current leads say we can use feature detection rather than pattern matching. Manav is head on this
 - **Final Product Development**... work with Faris to integrate software with Raspberry Pi and Arducam... build prototype final device... build minimum viable product... give to lab to beta test
+- **Make software package-independent**... code our own dependencies so we don't need to worry about version requirements. re-write opencv stuff if needed
